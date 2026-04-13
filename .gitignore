@@ -1,0 +1,99 @@
+############################################
+# Spring Boot / Java / Maven
+############################################
+HELP.md
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Keep target folders inside src if needed
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+############################################
+# Logs
+############################################
+*.log
+logs/
+*.out
+*.err
+
+############################################
+# OS Files
+############################################
+.DS_Store
+Thumbs.db
+
+############################################
+# IDEs
+############################################
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+### Eclipse / STS ###
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+############################################
+# Build Tools
+############################################
+
+### Maven ###
+.mvn/timing.properties
+
+### Gradle ###
+.gradle/
+build/
+
+############################################
+# Environment / Secrets
+############################################
+.env
+.env.*
+*.local
+
+############################################
+# Spring Boot Devtools
+############################################
+.spring-boot-devtools.properties
+
+############################################
+# Docker
+############################################
+*.log
+docker-compose.override.yml
+
+############################################
+# Test / Coverage
+############################################
+/coverage/
+/jacoco.exec
+
+############################################
+# Misc
+############################################
+*.swp
+*.swo
+*~
